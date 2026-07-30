@@ -1,5 +1,7 @@
 <h1 align="center">Hi, I'm Sohan Miryalkar</h1>
 
+<p align="center"><strong><a href="https://sohan-live-project-lab.miryalkarsohan.chatgpt.site/#profile">Explore my live project lab</a></strong></p>
+
 <p align="center">
   AI Engineer and Data Scientist building reliable machine-learning systems, data products, and LLM-powered applications.
 </p>
