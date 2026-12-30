@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 286" width="1080" height="286">
+<title>Sohan Miryalkar | Quantitative research, data science, ML and AI</title>
+<defs><linearGradient id="ink"><stop stop-color="#102536"/><stop offset="1" stop-color="#071322"/></linearGradient><linearGradient id="wave"><stop stop-color="#59eac9"/><stop offset="1" stop-color="#8897ff"/></linearGradient></defs>
+<rect width="1080" height="286" rx="18" fill="url(#ink)"/>
+<g stroke="url(#wave)" fill="none" stroke-width="1.6">
+<path opacity="0.95" d="M610 241 C693 241 655 40 717 40 S747 241 945 241"/>
+<path opacity="0.93" d="M615 238 C701 238 663 43 725 43 S755 238 950 238"/>
+<path opacity="0.91" d="M620 235 C709 235 671 46 733 46 S763 235 955 235"/>
+<path opacity="0.89" d="M625 232 C717 232 679 49 741 49 S771 232 960 232"/>
+<path opacity="0.87" d="M630 229 C725 229 687 52 749 52 S779 229 965 229"/>
+<path opacity="0.85" d="M635 226 C733 226 695 55 757 55 S787 226 970 226"/>
+<path opacity="0.84" d="M640 223 C741 223 703 58 765 58 S795 223 975 223"/>
+<path opacity="0.82" d="M645 220 C749 220 711 61 773 61 S803 220 980 220"/>
+<path opacity="0.80" d="M650 217 C757 217 719 64 781 64 S811 217 985 217"/>
+<path opacity="0.78" d="M655 214 C765 214 727 67 789 67 S819 214 990 214"/>
+<path opacity="0.76" d="M660 211 C773 211 735 70 797 70 S827 211 995 211"/>
+<path opacity="0.74" d="M665 208 C781 208 743 73 805 73 S835 208 1000 208"/>
+<path opacity="0.72" d="M670 205 C789 205 751 76 813 76 S843 205 1005 205"/>
+<path opacity="0.70" d="M675 202 C797 202 759 79 821 79 S851 202 1010 202"/>
+<path opacity="0.68" d="M680 199 C805 199 767 82 829 82 S859 199 1015 199"/>
+<path opacity="0.67" d="M685 196 C813 196 775 85 837 85 S867 196 1020 196"/>
+<path opacity="0.65" d="M690 193 C821 193 783 88 845 88 S875 193 1025 193"/>
+<path opacity="0.63" d="M695 190 C829 190 791 91 853 91 S883 190 1030 190"/>
+<path opacity="0.61" d="M700 187 C837 187 799 94 861 94 S891 187 1035 187"/>
+<path opacity="0.59" d="M705 184 C845 184 807 97 869 97 S899 184 1040 184"/>
+<path opacity="0.57" d="M710 181 C853 181 815 100 877 100 S907 181 1045 181"/>
+<path opacity="0.55" d="M715 178 C861 178 823 103 885 103 S915 178 1050 178"/>
+<path opacity="0.53" d="M720 175 C869 175 831 106 893 106 S923 175 1055 175"/>
+<path opacity="0.51" d="M725 172 C877 172 839 109 901 109 S931 172 1060 172"/>
+<path opacity="0.49" d="M730 169 C885 169 847 112 909 112 S939 169 1065 169"/>
+<path opacity="0.47" d="M735 166 C893 166 855 115 917 115 S947 166 1070 166"/>
+<path opacity="0.46" d="M740 163 C901 163 863 118 925 118 S955 163 1075 163"/>
+<path opacity="0.44" d="M745 160 C909 160 871 121 933 121 S963 160 1080 160"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f6fafc">
+<path stroke="#ffbc76" stroke-width="4" d="M48 62h39"/>
+<text x="102" y="68" font-size="18" fill="#72e8d0" letter-spacing="3" font-family="monospace">RESEARCH PORTFOLIO</text>
+<text x="44" y="146" font-size="64" font-weight="700" letter-spacing="-2">Sohan Miryalkar</text>
+<text x="48" y="198" font-size="26" fill="#c4d9e9">Quantitative research · Data science</text>
+<text x="48" y="234" font-size="26" fill="#c4d9e9">Machine learning · Applied AI</text>
+</g></svg>

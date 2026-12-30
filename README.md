@@ -1,49 +1,34 @@
-<h1 align="center">Hi, I'm Sohan Miryalkar</h1>
+![Sohan Miryalkar — Quantitative research, data science, machine learning and applied AI](./assets/research.svg)
 
-<p align="center">
-  AI Engineer and Data Scientist building reliable machine-learning systems, data products, and LLM-powered applications.
-</p>
+[LinkedIn](https://www.linkedin.com/in/sohanmiryalkar/)  ·  [Email](mailto:miryalkarsohan@gmail.com)  ·  [Interactive demos](https://sohan-live-project-lab.miryalkarsohan.chatgpt.site/)  ·  [All repositories](https://github.com/sohanmirylkar?tab=repositories)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sohanmiryalkar/">LinkedIn</a> ·
-  <a href="mailto:miryalkarsohan@gmail.com">Email</a> ·
-  <a href="https://github.com/sohanmirylkar?tab=repositories">Projects</a>
-</p>
+I build models and tools for people making decisions under uncertainty. My favorite part is figuring out **which errors matter most** and how to measure them.
 
-## About me
+My background includes graduate work in data science at Drexel University and AI and data projects at Accenture, Rizzle AI, and DigiQuanta.
 
-I am pursuing an M.S. in Data Science at Drexel University and enjoy turning ambiguous problems into practical, well-engineered products. My work spans generative AI, retrieval-augmented generation, machine learning, analytics, backend APIs, data pipelines, and cloud platforms.
+## Which customers should a retention team call?
 
-I have contributed to AI and data initiatives at Accenture, Rizzle AI, and DigiQuanta. I am particularly interested in systems that automate repetitive work, make complex information easier to use, and help teams make better decisions.
+In my [credit card churn study](https://github.com/sohanmirylkar/DSCI-521-001-Final-Project), the best model depended on how many calls the team could make.
 
-## Featured projects
+| Model | Precision | Recall | F1 |
+| :--- | ---: | ---: | ---: |
+| Logistic regression | 51.9% | **80.6%** | 63.1% |
+| Random forest | **92.0%** | 74.2% | **82.1%** |
 
-| Project | What it demonstrates |
-| --- | --- |
-| [AI Relationship Intelligence Platform](https://github.com/sohanmirylkar/AI-Relationship-Intelligence-Platform) | FastAPI, Streamlit, LLM routing, RAG, CRM workflows, relationship graphs, testing, and Docker |
-| [Network Intrusion Anomaly Detection](https://github.com/sohanmirylkar/INFO-629-001) | Deep autoencoders, real-time inference, explainability, baselines, and an operational dashboard |
-| [Credit Card Churn Prediction](https://github.com/sohanmirylkar/DSCI-521-001-Final-Project) | Statistical analysis, feature importance, supervised learning, and business recommendations |
-| [SpaceX Landing Prediction](https://github.com/sohanmirylkar/SpaceX_project) | Data collection, SQL, geospatial analysis, Plotly Dash, and classification |
-| [Open Doors Analysis](https://github.com/sohanmirylkar/DSCI-591-001-PROJECT) | Longitudinal education-data analysis, visualization, and concentration metrics |
+**With a limited call list**, I’d start with the random forest. About 92 of every 100 customers it flagged actually left. **If missing a customer costs more**, I’d test logistic regression, which identified 6.4 percentage points more of the customers who left.
 
-## Core toolkit
+The next experiment I’d run is to compare both models at the same call budget and measure how many churners each captures.
 
-**AI and machine learning:** Python, scikit-learn, TensorFlow, PyTorch, NLP, LLM applications, RAG<br>
-**Data:** Pandas, NumPy, SQL, PostgreSQL, MongoDB, Snowflake, visualization and analytics<br>
-**Engineering:** FastAPI, Flask, React, Git, Docker, REST APIs, automated testing<br>
-**Cloud and platforms:** AWS, Azure, Google Cloud, Supabase
+## Selected work
 
-## Current interests
+| Research question | Approach |
+| :--- | :--- |
+| [How do share prices move alongside revenue?](https://github.com/sohanmirylkar/Analyzing_Historical_Stock_Revenue_Data_and_Building_a_Dashboard) | Compare Tesla and GameStop price histories with quarterly revenue in interactive Plotly charts. [Explore the dashboard](https://sohan-live-project-lab.miryalkarsohan.chatgpt.site/#stocks) |
+| [How concentrated is international enrollment?](https://github.com/sohanmirylkar/DSCI-591-001-PROJECT) | Use a Lorenz curve and Gini coefficient to measure how unevenly international students are distributed across US institutions. |
+| [When should network traffic trigger an alert?](https://github.com/sohanmirylkar/INFO-629-001) | Calibrate thresholds on autoencoder reconstruction errors and compare detection performance with Isolation Forest and One-Class SVM. |
+| [Can a reader check an AI answer?](https://github.com/sohanmirylkar/contextline-rag-workbench) | Contextline retrieves passages by cosine similarity and returns citations alongside answers through a FastAPI service. |
+| [What needs follow-up after an investor meeting?](https://github.com/sohanmirylkar/AI-Relationship-Intelligence-Platform) | Connect meeting notes, relationship maps and CRM updates in an analyst workspace. [Try the demo](https://sohan-live-project-lab.miryalkarsohan.chatgpt.site/#irip) |
 
-- Production-grade LLM and agent workflows
-- Retrieval, evaluation, and AI cost governance
-- Applied machine learning for operational decision support
-- Reliable APIs and data-intensive applications
+**Tools I use** · Python, SQL, pandas, NumPy, scikit-learn, PyTorch, FastAPI, PostgreSQL and Docker
 
-## Connect
-
-I am open to conversations about AI engineering, data science, research collaborations, and product-focused technical work.
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=sohanmirylkar&show_icons=true&hide_border=true" alt="Sohan's GitHub statistics">
-</p>
+I’m interested in quantitative research, data science, machine learning and applied AI roles. [Get in touch](mailto:miryalkarsohan@gmail.com).
