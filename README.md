@@ -66,7 +66,13 @@ The next experiment I’d run is to compare both models at the same call budget 
 ## Public activity
 
 <!-- public:start -->
-[Browse repositories](https://github.com/sohanmirylkar?tab=repositories) · [Recent activity](https://github.com/sohanmirylkar?tab=overview) · [Technical notes](lab/README.md)
+**14 public projects** · 0 stars · Updated 2026-12-30 UTC  
+Recently pushed · [Analyzing_Historical_Stock_Revenue_Data_and_Building_a_Dashboard](https://github.com/sohanmirylkar/Analyzing_Historical_Stock_Revenue_Data_and_Building_a_Dashboard) · [AI-Relationship-Intelligence-Platform](https://github.com/sohanmirylkar/AI-Relationship-Intelligence-Platform) · [website](https://github.com/sohanmirylkar/website)  
+Newest · [learnloom-adaptive-learning](https://github.com/sohanmirylkar/learnloom-adaptive-learning) · [contextline-rag-workbench](https://github.com/sohanmirylkar/contextline-rag-workbench) · [flowmetric-analytics-automation](https://github.com/sohanmirylkar/flowmetric-analytics-automation)
+
+`····························` 0 public pushes visible in the last 28 days. Sampled from the latest 100 public events. Excludes this profile.
+
+Notebook · [Trading costs](lab/README.md#trading-costs) · [Portfolio risk](lab/README.md#portfolio-risk) · [Option pricing](lab/README.md#option-pricing)
 <!-- public:end -->
 
 [Get in touch](mailto:miryalkarsohan@gmail.com) about research, engineering roles or a project you’d like to compare notes on.
